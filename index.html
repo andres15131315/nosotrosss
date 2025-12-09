@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karina & Andrés</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: linear-gradient(135deg, #ffb3da, #ffe3f2);
+            overflow: hidden;
+            font-family: "Arial", sans-serif;
+        }
+
+        h1 {
+            color: #b8005c;
+            font-size: 3rem;
+            text-shadow: 0px 0px 12px #ffffff;
+            animation: fadeIn 2s ease;
+        }
+
+        h2 {
+            color: #7a0040;
+            margin-top: -10px;
+            font-size: 1.4rem;
+            animation: fadeIn 3s ease;
+        }
+
+        /* Botón */
+        .enter-btn {
+            margin-top: 35px;
+            padding: 15px 35px;
+            background: #c22173;
+            border: none;
+            font-size: 1.5rem;
+            border-radius: 12px;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0px 0px 15px rgba(255, 89, 150, 0.7);
+            transition: 0.25s;
+            animation: fadeInUp 2.5s ease;
+        }
+
+        .enter-btn:hover {
+            transform: scale(1.12);
+            box-shadow: 0px 0px 25px rgba(255, 89, 150, 1);
+        }
+
+        /* Corazones flotando */
+        .heart {
+            position: absolute;
+            bottom: -20px;
+            color: #ff2b77;
+            font-size: 25px;
+            animation: floatUp 4s linear infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) scale(1); opacity: 1; }
+            100% { transform: translateY(-120vh) scale(1.6); opacity: 0; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Karina & Andrés</h1>
+    <h2>Nuestro pequeño mundo lleno de recuerdos 💖</h2>
+
+    <button class="enter-btn" onclick="window.location.href='album.html'">
+        Entrar al Álbum 📖
+    </button>
+
+    <script>
+        // Corazones flotando
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerHTML = "❤️";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = (3 + Math.random() * 2) + "s";
+            document.body.appendChild(heart);
+
+            setTimeout(() => heart.remove(), 5000);
+        }
+
+        setInterval(createHeart, 500);
+
+    </script>
+
+</body>
+</html>

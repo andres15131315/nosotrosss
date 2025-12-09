@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Álbum de Karina y Andrés</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- MARIPOSAS -->
+    <div id="butterflies-container"></div>
+
+    <!-- CORAZONES -->
+    <div id="hearts-container"></div>
+
+    <h1 class="title">Álbum de Karina & Andrés</h1>
+
+    <!-- LIBRO -->
+    <div class="album-wrapper">
+        <button id="prevBtn" class="nav-btn">◀</button>
+
+        <div class="book">
+            <div id="pageLeft" class="page-side"></div>
+            <div id="pageRight" class="page-side"></div>
+        </div>
+
+        <button id="nextBtn" class="nav-btn">▶</button>
+    </div>
+
+    <!-- AGREGAR FOTO -->
+    <div class="add-photo-container">
+        <h2>Agregar nueva foto</h2>
+        <input type="file" id="photoFile" accept="image/*">
+        <button id="addPhotoBtn">Agregar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
